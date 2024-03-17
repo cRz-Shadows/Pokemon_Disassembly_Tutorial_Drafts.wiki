@@ -1,0 +1,33 @@
+The process of expanding the phone contacts is short and simple. This may cause bugs in previously created saves. Newly created saves should work fine.
+
+## 1. Move around wram
+
+If we want to expand the phone contacts list, we need space to expand them in [ram/wram.asm](../blob/master/ram/wram.asm). Luckily there is space directly below wPhoneList to do this:
+
+```diff
+...
+
+wSafariTimeRemaining:: dw
+
+wPhoneList:: ds CONTACT_LIST_SIZE + 1
+
+-	ds 22
++	ds 2
+
+wLuckyNumberShowFlag:: db
+...
+```
+
+Which will give us an extra 20 slots for our contacts list, since each contact takes up one byte.
+
+## 2. Increase bag size
+
+Now inside of [constants/phone_constants.asm](../blob/master/constants/phone_constants.asm), all we need to do is increase the contacts list size. 
+
+``` diff
+; maximum number of pokegear contacts
+- DEF CONTACT_LIST_SIZE EQU 10
++ DEF CONTACT_LIST_SIZE EQU 30
+```
+
+There are 29 phone numbers total in base crystal, so this allows for all contacts to be stored at once. Again, this may create bugs in previous saves, so remember to start a new game after implementing it.
