@@ -20,7 +20,7 @@ wLuckyNumberShowFlag:: db
 
 Which will give us an extra 20 slots for our contacts list, since each contact takes up one byte.
 
-## 2. Increase bag size
+## 2. Increase list size
 
 Now inside of [constants/phone_constants.asm](../blob/master/constants/phone_constants.asm), all we need to do is increase the contacts list size. 
 
