@@ -1,1 +1,6 @@
-Welcome to the Pokemon_Disassembly_Tutorial_Drafts wiki!
+- [Add More Pages To The Game Credits](../wiki/Add-More-Pages-To-The-Game-Credits)
+- [Allow Learned Moves To Overwrite HM Moves](../wiki/Allow-Learned-Moves-To-Overwrite-HM-Moves)
+- [Bag Expansion](../wiki/Bag-Expansion)
+- [Dynamic Level Scaling](../wiki/Dynamic-Level-Scaling)
+- [Fast Heal](../wiki/Fast-Heal)
+- [Phone Contacts List Expansion](../wiki/Phone-Contacts-List-Expansion)
