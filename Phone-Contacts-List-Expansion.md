@@ -6,13 +6,19 @@ If we want to expand the phone contacts list, we need space to expand them in [r
 
 ```diff
 ...
+wStepCount:: db
+wPoisonStepCount:: db
+-	ds 2
+wHappinessStepCount:: db
+-	ds 1
 
+wParkBallsRemaining::
+wSafariBallsRemaining:: db
 wSafariTimeRemaining:: dw
 
 wPhoneList:: ds CONTACT_LIST_SIZE + 1
-
+-
 -	ds 22
-+	ds 2
 
 wLuckyNumberShowFlag:: db
 ...
