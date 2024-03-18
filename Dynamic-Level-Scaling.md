@@ -208,7 +208,7 @@ Then in [maps/OlivineGym.asm](../blob/master/maps/OlivineGym.asm), edit:
     ...
 ```
 
-And finally in [maps/OlivineGym.asm](../blob/master/maps/OlivineGym.asm), edit:
+And finally in [maps/MahoganyGym.asm](../blob/master/maps/MahoganyGym.asm), edit:
 ``` diff
     ...
     winlosstext PryceText_Impressed, 0
