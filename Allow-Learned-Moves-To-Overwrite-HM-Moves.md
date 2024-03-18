@@ -21,9 +21,9 @@ By default, all non tossable items are able to be deposited to the PC. This mean
 ```diff
 ...
 
-    ld a, 1
+        ld a, 1
 	ld [wItemQuantityChange], a
--   jr .ContinueDeposit
+-       jr .ContinueDeposit
 +	jr .TooImportantToDeposit
 
 .AskQuantity:
