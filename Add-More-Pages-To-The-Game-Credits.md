@@ -61,11 +61,11 @@ The important parts to understand here are:
 
 - The numbers in the code which places text on the page refer to the line it will be placed on. There are 6 lines (0 to 5) which can be used per page, assuming you stick with the original formatting. The top line is usually used for a page title.
     ```
-	    db             MODERATORS, 0
-        db       MOD1, 1
-        db       MOD2, 2
-        db       MOD3, 3
-        db       MOD4, 4
+	    db             DEVS, 0
+        db       DEV1, 1
+        db       DEV2, 2
+        db       DEV3, 3
+        db       DEV4, 4
     ```
 
 - When we have only one name on a page, we can use the 1st line instead of the 0th line for the title, to better center the text on the page.
@@ -111,11 +111,11 @@ To add our two new pages in using the Ditto scene, edit [data/credits_script.asm
 +
 +	db CREDITS_WAIT, 12
 +
-+   db             MODERATORS, 0
-+	db       MOD1, 1
-+	db       MOD2, 2
-+	db       MOD3, 3
-+	db       MOD4, 4
++   db             DEVS, 0
++	db       DEV1, 1
++	db       DEV2, 2
++	db       DEV3, 3
++	db       DEV4, 4
 +
 +	db CREDITS_WAIT, 12
 +
