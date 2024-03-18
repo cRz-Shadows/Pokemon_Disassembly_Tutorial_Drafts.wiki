@@ -1,4 +1,4 @@
-The process of expanding the phone contacts is short and simple. This may cause bugs in previously created saves. Newly created saves should work fine.
+The process of expanding the phone contacts is short and simple. THIS WILL BREAK PREVIOUS SAVE COMPATABILITY! Newly created saves should work fine.
 
 ## 1. Move around wram
 
@@ -36,4 +36,4 @@ Now inside of [constants/phone_constants.asm](../blob/master/constants/phone_con
 + DEF CONTACT_LIST_SIZE EQU 30
 ```
 
-There are 29 phone numbers total in base crystal, so this allows for all contacts to be stored at once. Again, this may create bugs in previous saves, so remember to start a new game after implementing it.
+There are 29 phone numbers total in base crystal, so this allows for all contacts to be stored at once. Again, this will break previous save compatability, so remember to start a new game after implementing it.
