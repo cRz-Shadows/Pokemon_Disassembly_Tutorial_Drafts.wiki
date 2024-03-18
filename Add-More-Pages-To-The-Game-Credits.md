@@ -5,19 +5,19 @@ There is a limit of 19 characters maximum for each line. Note that we need to ad
 
 In [data/credits_strings.asm](../blob/master/data/credits_strings.asm), add the names you want to add to the credits as well as any page titles, for example:
 ``` diff
-.TextTranslation:     db "  TEXT TRANSLATION@"
-.PaadTesting:         db "    PAAD TESTING@"
+.TextTranslation:         db "  TEXT TRANSLATION@"
+.PaadTesting:             db "    PAAD TESTING@"
 +.CreatedBy:		  db "     CREATED BY@"
-+.Creator: 		      db "      CREATOR@"
-+.Devs:				  db "     DEVELOPERS@"
-+.Dev1: 		      db "     DEVELOPER1@"
-+.Dev2: 		      db "     DEVELOPER2@"
-+.Dev3: 		      db "     DEVELOPER3@"
-+.Dev4: 		      db "     DEVELOPER4@"
-+.Pret:               db "  THANK YOU TO THE"
-+					next " PRET TEAM FOR THE"
-+					next "    POKECRYSTAL"
-+					next "    DISASSEMBLY@"
++.Creator: 		  db "      CREATOR@"
++.Devs:			  db "     DEVELOPERS@"
++.Dev1: 		  db "     DEVELOPER1@"
++.Dev2: 		  db "     DEVELOPER2@"
++.Dev3: 		  db "     DEVELOPER3@"
++.Dev4: 		  db "     DEVELOPER4@"
++.Pret:                   db "  THANK YOU TO THE"
++				next " PRET TEAM FOR THE"
++				next "    POKECRYSTAL"
++				next "    DISASSEMBLY@"
 
 .Copyright:
 ```
