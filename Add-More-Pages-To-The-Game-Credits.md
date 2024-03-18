@@ -8,7 +8,7 @@ In [data/credits_strings.asm](../blob/master/data/credits_strings.asm), add the 
 .TextTranslation:     db "  TEXT TRANSLATION@"
 .PaadTesting:         db "    PAAD TESTING@"
 +.CreatedBy:		  db "     CREATED BY@"
-+.Creator: 		      db "    CRZ SHADOWS@"
++.Creator: 		      db "      CREATOR@"
 +.Devs:				  db "     DEVELOPERS@"
 +.Dev1: 		      db "     DEVELOPER1@"
 +.Dev2: 		      db "     DEVELOPER2@"
