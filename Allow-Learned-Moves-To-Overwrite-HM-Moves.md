@@ -3,9 +3,9 @@
 This is a very simple minor quality of life improvement. Note that if a HM move is overwritten is certain areas, then the pokemon that can learn it is released, the player will no longer have the ability to relearn the HM.
 
 ```diff
-    pop de
+        pop de
 	ld a, d
--   jr c, .hmmove
+-       jr c, .hmmove
 +	; jr c, .hmmove ; prevent removing HM moves
 	pop hl
 	add hl, bc
