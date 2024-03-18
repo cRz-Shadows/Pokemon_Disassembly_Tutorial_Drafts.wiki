@@ -1,4 +1,4 @@
-The process of expanding the phone contacts is short and simple. THIS WILL BREAK PREVIOUS SAVE COMPATABILITY! Newly created saves should work fine.
+The process of expanding the phone contacts is short and simple. `THIS WILL BREAK PREVIOUS SAVE COMPATABILITY!` Newly created saves should work fine.
 
 ## 1. Move around wram
 
