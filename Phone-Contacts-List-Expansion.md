@@ -24,7 +24,7 @@ wLuckyNumberShowFlag:: db
 ...
 ```
 
-Which will give us an extra 20 slots for our contacts list, since each contact takes up one byte.
+Which will give us an extra 20 slots for our contacts list, since each contact takes up one byte. Note that we cleared 5 extra bytes, so that we do not overflow WRAMX 1.
 
 ## 2. Increase contacts list size
 
