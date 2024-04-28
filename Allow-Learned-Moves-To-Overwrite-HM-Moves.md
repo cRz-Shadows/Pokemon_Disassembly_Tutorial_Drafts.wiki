@@ -15,6 +15,7 @@ The called function `.hmmove checks whether the move is an HM or not. We can sim
 
 
 ## 2: Make Non Tossable Items Unable To Be Deposited To The PC
+You can skip this step if you have already implemented [Infinitely Reusable TMs](../wiki/Infinitely-reusable-TMs), as this tutorial [makes all TMs or HMs unable to be deposited to the PC](../wiki/Infinitely-reusable-TMs#7-prevent-depositing-tmhms-into-the-pc).
 
 By default, all non tossable items are able to be deposited to the PC. This means the player can deposit key items required for progression and HMs, both of which don't take up regular bag space so the player would almost never have good reason to deposit them. Preventing this is very simple:
 
