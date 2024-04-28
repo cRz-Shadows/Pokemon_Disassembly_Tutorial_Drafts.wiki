@@ -2,6 +2,8 @@
 
 This is a very simple minor quality of life improvement. Note that if a HM move is overwritten is certain areas, then the pokemon that can learn it is released, the player will no longer have the ability to relearn the HM.
 
+The called function `.hmmove checks whether the move is an HM or not. We can simply remove the call to prevent running this check.
+
 ```diff
         pop de
 	ld a, d
