@@ -1,4 +1,4 @@
-The process of expanding the bag is short and simple. This will break any previous saves as entering the bag will cause the game to freeze and stop accepting inputs. Newly created saves should work fine.
+The process of expanding the bag is short and simple. `THIS WILL BREAK PREVIOUS SAVE COMPATABILITY` as entering the bag will cause the game to freeze and stop accepting inputs. Newly created saves should work fine.
 
 ## 1. Move around wram
 
