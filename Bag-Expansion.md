@@ -51,7 +51,7 @@ wEventFlags:: flag_array NUM_EVENTS
 
 ## 2. Increase bag size
 
-Inside of [constants/item_data_constants.asm](../blob/master/constants/item_data_constants.asm), all we need to do is increase the item bag size now. By moving the ball and PC item bag storage elsewhere, we have cleared `12 * 2 + 1 + 1 + 49 * 2 + 1 + 1 = 126` bytes of storage for our item bag. Since each item takes up two bytes, this gives us an extra 64 items we can store. Note that we have to decrease the PC item storage by one, since the whole 50 items would not quite fit in 100 bytes:
+Inside of [constants/item_data_constants.asm](../blob/master/constants/item_data_constants.asm), all we need to do is increase the item bag size now. By moving the ball and PC item bag storage elsewhere, we have cleared `(12 * 2 + 1) + (50 * 2 + 1) = 126` bytes of storage for our item bag. Since each item takes up two bytes, this gives us an extra 64 items we can store. Note that we have to decrease the PC item storage by one, since the whole 50 items would not quite fit in 100 bytes:
 
 ``` diff
 
